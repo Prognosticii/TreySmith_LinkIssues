@@ -1,0 +1,40 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+	<title>My New Hugo Site</title>
+	<link>https://example.org/tags/</link>
+	<description>Recent content in Tags on My New Hugo Site</description>
+	<generator>Hugo -- gohugo.io</generator>
+	<language>en-us</language>
+    
+        <atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" />
+	
+	
+	<item>
+		<title>Personal</title>
+		<link>https://example.org/personal/</link>
+		<pubDate>Mon, 15 Dec 2025 20:01:46 -0500</pubDate>
+		
+		<guid>https://example.org/personal/</guid>
+		<description>&lt;p&gt;THis isa a personal document.&lt;/p&gt;
+</description>
+	</item>
+	
+	<item>
+		<title>about</title>
+		<link>https://example.org/about/</link>
+		<pubDate>Mon, 15 Dec 2025 19:06:48 -0500</pubDate>
+		
+		<guid>https://example.org/about/</guid>
+		<description>&lt;p&gt;Here is some content.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;List Item&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;: Tab&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Numbered&lt;/li&gt;
+&lt;/ol&gt;
+</description>
+	</item>
+	
+	</channel>
+</rss>
